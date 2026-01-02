@@ -1,0 +1,198 @@
+body {
+    font-family: arial;
+    background-color: rgba(203, 203, 226, 0.833);
+}
+
+/* Primer Post */
+
+header{
+    font-size:30px;
+    padding: 20px;
+    background-color: white;
+}
+
+#Picture1 img{
+   width: 600px;
+    height:450px;   
+    object-fit:cover;
+}
+
+#User1{
+    text-size-adjust: 30px;
+    font-size: 15px;
+    width:550px;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    text-align: left;
+}
+
+#p1 {
+    margin-left:15px;
+    text-align:left;
+    font-size: 14px;
+    width:550px;
+}
+
+.Post1{
+  margin-top: 20px;
+    background-color: white;
+    margin-left: 450px;
+    width: 600px;
+    height:600px;
+}
+
+#Time1 h2{
+    color: rgb(153, 142, 142);
+    display:flex;
+    padding:5px;
+    height: 39px;
+    width:80px;
+    align-items: center;
+    justify-content: center;
+    text-align: right;
+}
+
+.InsidePost1{
+    height:80px;
+    display: flex;
+}
+
+/* Segundo Post */
+
+#Picture2 img{
+    width: 600px;
+    height:500px;
+    object-fit:cover;
+}
+
+.Post2{
+    margin-top: 20px;
+    background-color: white;
+    margin-left: 450px;
+    width: 600px;
+    height:650px;
+}
+#Time2{
+    font-size: 30px;
+    color: rgb(153, 142, 142);
+    display:flex;
+    padding:22px;
+    height: 39px;
+    width:80px;
+    align-items: center;
+    justify-content: center;
+    text-align:center;
+}
+#User2{
+    font-size:xx-large;
+    width:600px;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+
+}
+.InsidePost2{
+    height:80px;
+  display: flex;
+}
+#p2{
+    margin-left:15px;
+    text-align:left;
+    font-size: 14px;
+    width:550px;
+}
+
+/* Tercer Post */
+
+#Picture3 img{
+    width: 600px;
+    height:500px;
+    object-fit:cover;
+}
+
+.Post3{
+    margin-top: 20px;
+    background-color: white;
+    margin-left: 450px;
+    width: 600px;
+    height:650px;
+}
+#Time3{
+    font-size: 40px;
+    color: rgb(153, 142, 142);
+    display:flex;
+    padding:22px;
+    height: 39px;
+    width:80px;
+    align-items: center;
+    justify-content: center;
+    text-align:center;
+}
+#User3{
+    font-size:xx-large;
+    width:600px;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+
+}
+.InsidePost3{
+    height:80px;
+  display: flex;
+}
+#p3{
+   margin-left:15px;
+    text-align:left;
+    font-size: 14px;
+    width:550px;
+}
+
+/* Cuarto Post */
+
+#Picture4 img{
+    width: 600px;
+    height:500px;
+    object-fit:cover;
+}
+
+.Post4{
+    margin-top: 20px;
+    background-color: white;
+    margin-left: 450px;
+    width: 600px;
+    height:650px;
+}
+#Time4{
+    font-size: 40px;
+    color: rgb(153, 142, 142);
+    display:flex;
+    padding:22px;
+    height: 39px;
+    width:80px;
+    align-items: center;
+    justify-content: center;
+    text-align:center;
+}
+#User4{
+    font-size:xx-large;
+    width:600px;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+
+}
+.InsidePost4{
+    height:80px;
+  display: flex;
+}
+#p4{
+   margin-left:15px;
+    text-align:left;
+    font-size: 14px;
+    width:550px;
+}
+
+
+
+
